@@ -1,0 +1,27 @@
+﻿<Page x:Class="CulinaryBook.Pages.PageAvtoris"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:CulinaryBook.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageAvtoris">
+
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Pages/inline_image_preview.jpg"/>
+        </Grid.Background>
+        <TextBlock HorizontalAlignment="Left" Margin="210,188,0,0" TextWrapping="Wrap" Text="Введите логин:" VerticalAlignment="Top" Height="29" FontSize="20" RenderTransformOrigin="0.49,0.517"/>
+        <Image Margin="268,10,268,292" Source="/74639e6d359e2f36f1bf9370ab369018 (1).png" Stretch="Fill"/>
+        <PasswordBox x:Name="txtPassword" HorizontalAlignment="Left" Margin="450,236,0,0" VerticalAlignment="Top" Width="149" Height="25"/>
+        <TextBlock HorizontalAlignment="Left" Margin="450,188,0,0" TextWrapping="Wrap" Text="Введите пароль:" VerticalAlignment="Top" FontSize="20" Height="29"/>
+        <TextBox x:Name="txtLogin" HorizontalAlignment="Left" Margin="210,235,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Height="26" AutomationProperties.Name="txtLogin" RenderTransformOrigin="0.527,0.456"/>
+        <Button Content="Войти" HorizontalAlignment="Center" Margin="0,275,0,0" VerticalAlignment="Top" Height="35" Width="140" RenderTransformOrigin="0.145,0.421" Click="Button_Click" Background="#FFFFE3E3" FontSize="18"/>
+        <Button Content="Зарегистрироваться" HorizontalAlignment="Center" Margin="0,359,0,0" VerticalAlignment="Top" Height="35" Width="140" RenderTransformOrigin="0.145,0.421" AutomationProperties.IsRequiredForForm="True" Background="#FFFFE3E3" FontSize="14.5" Click="Button_Click_1"/>
+        <TextBlock HorizontalAlignment="Center" TextWrapping="Wrap" VerticalAlignment="Top" Height="29" FontSize="22" RenderTransformOrigin="0.49,0.517" Margin="0,151,0,0"><Run Language="ru-ru" Text="Вход"/></TextBlock>
+        <TextBlock HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Height="29" FontSize="16" RenderTransformOrigin="0.49,0.517" Margin="282,325,0,0"><Run Language="ru-ru" Text="Нет аккаунта? Зарегистрируйтесь:"/></TextBlock>
+        <Button Content="Войти" HorizontalAlignment="Center" Margin="0,275,0,0" VerticalAlignment="Top" Height="35" Width="140" RenderTransformOrigin="0.145,0.421" Click="Button_Click" Background="#FFFFE3E3" FontSize="18"/>
+
+    </Grid>
+</Page>
